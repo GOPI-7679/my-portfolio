@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vatala Gopi Krishna | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: white;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background: #111b30;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav h2 { color: #38bdf8; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover { color: #38bdf8; }
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero span { color: #38bdf8; }
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 650px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover { background: #0369a1; }
+
+h2.title {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #17243b;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid #263b59;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #172f4d;
+    color: #7dd3fc;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+ul { padding-left: 20px; }
+
+.contact a { color: #38bdf8; }
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111b30;
+    color: #94a3b8;
+}
+
+@media(max-width: 600px) {
+    nav { flex-direction: column; gap: 10px; }
+    nav a { margin: 0 8px 0 0; }
+    .hero h1 { font-size: 35px; }
+    section { padding: 55px 7%; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Gopi Krishna</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Hello, I'm <span>Gopi Krishna</span></h1>
+    <h2>Data Analyst  And Data Scientist</Data>| Python Developer</h2>
+
+    <p>
+        Computer Science graduate specializing in AI and Machine Learning.
+        Passionate about data analytics, Python, SQL and transforming
+        data into meaningful insights. Interested in solving real-world
+        problems through technology.
+    </p>
+
+    <a href="#projects" class="btn">Explore My Projects</a>
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+    <div class="card">
+        <p>
+            I am a B.Tech graduate in Computer Science and Engineering
+            with specialization in Artificial Intelligence and Machine
+            Learning from VVIT College, Guntur.
+        </p>
+        <br>
+        <p>
+            I have completed an internship as a Data Scientist Intern,
+            where I gained practical exposure to data annotation,
+            auditing, frame extraction and computer vision workflows.
+            I enjoy learning new technologies and continuously
+            improving my technical skills.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Power BI</span>
+        <span>Microsoft Excel</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+        <span>Data Visualization</span>
+        <span>EDA</span>
+        <span>Machine Learning</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Git & GitHub</span>
+        <span>Label Studio</span>
+        <span>MLflow</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">My Projects</h2>
+
+    <div class="card">
+        <h3>1. Clinical Outcome Validation of Embryo Grading</h3>
+        <p>
+            • Analyzed dashboard results covering 15,642 embryos assessed, 8,348 transfers, and 3,256 clinical pregnancies; the
+dashboard reported a 39.02% clinical pregnancy rate.
+• Performed data preprocessing, exploratory data analysis, grouping, aggregation, and correlation analysis to examine
+clinical outcome patterns.
+• Compared pregnancy rates across morphology grades and developed Power BI KPI dashboards to communicate grading
+and outcome trends.
+• Applied data-quality checks and rule-based validation to assess grading consistency and flag records for further review.
+        </p>
+        <p><b>Tools:</b> Python, Pandas, SQL, Power BI, Excel</p>
+    </div>
+
+    <div class="card">
+        <h3>2. Loco Pilot Behaviour Detection</h3>
+        <p>
+            Worked on a computer vision project involving image
+            annotation, auditing, video frame extraction and
+            class-wise dataset preparation.
+        </p>
+        <p><b>Tools:</b> Python, Label Studio, MLflow, GCS</p>
+    </div>
+
+    <div class="card">
+        <h3>3. Data Analysis Projects</h3>
+        <p>
+            • Cleaned approximately 1,000 patient records and retained 755 records for analysis after addressing missing and
+inconsistent values.
+• Analyzed patient outcomes in Power BI: 406 live births (53.77%), 349 cases without live birth (46.23%), a 30.33% abortion
+rate, and an average patient age of 32.43 years.
+• Performed exploratory analysis of age, BHCG levels, live births, abortions, and neonatal outcomes; created interactive KPI
+cards and age-wise and outcome visualizations.
+• Used dashboard filters and visual comparisons to explore patient outcome patterns and support data-driven reporting.
+        </p>
+        <p><b>Tools:</b> Python, SQL, Power BI, Excel</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="title">Contact Me</h2>
+    <div class="card">
+        <p>Email Id: gopikrishna.vatala@gmail.com</p>
+        <p>Phone: +91 7997622837</p>
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/gopi-krishna-116b89413?utm_source=share_via&utm_content=profile&utm_medium=member_android">View LinkedIn Profile</a>
+        </p>
+        <p>
+            GitHub:
+            <a href="https://github.com/GOPI-7679">View GitHub Profile</a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Gopi Krishna | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
